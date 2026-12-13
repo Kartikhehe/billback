@@ -1,0 +1,12 @@
+{
+  "name": "billback",
+  "version": "1.0.0",
+  "description": "Snap the bill. Get your money back. Audits distributor purchase bills for kirana stores.",
+  "private": true,
+  "scripts": {
+    "test": "node --test audit.test.mjs",
+    "start": "npx serve ."
+  },
+  "author": "Kartik Raj",
+  "license": "MIT"
+}
